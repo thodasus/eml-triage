@@ -1,0 +1,11 @@
+{
+  "name": "eml-triage",
+  "version": "1.0.0",
+  "description": "Read a saved .eml file and triage it: auth results, header mismatches, links and attachments.",
+  "type": "module",
+  "bin": { "eml-triage": "bin/eml-triage.js" },
+  "engines": { "node": ">=20.0.0" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["phishing", "email", "dfir", "soc", "triage", "cli"],
+  "license": "MIT"
+}
