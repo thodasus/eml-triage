@@ -1,0 +1,35 @@
+From: "Microsoft 365" <it-support@micros0ft-secure.example>
+Reply-To: help@secure-billing.example
+Return-Path: <bounce@spamhost.example>
+Subject: Action required: verify your account
+Date: Wed, 17 Dec 2026 10:00:00 +0000
+Authentication-Results: mx.example.net;
+       spf=fail smtp.mailfrom=micros0ft-secure.example;
+       dkim=none;
+       dmarc=fail header.from=micros0ft-secure.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<p>Your mailbox is full. <a href=3D"http://login.micros0ft-secure.example/ve=
+rify">Verify now</a> or <a href=3D"https://xn--micros0ft-9ya.example/login">u=
+se the backup portal</a>.</p>
+<p><img src=3D"http://203.0.113.42/px.gif"></p>
+--b1
+Content-Type: application/pdf; name="invoice.pdf"
+Content-Disposition: attachment; filename="invoice.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJcfsj6IKMSAwIG9iago8PC9UeXBlIC9DYXRhbG9nPj4KZW5kb2JqCg==
+
+--b1
+Content-Type: application/octet-stream; name="update.exe"
+Content-Disposition: attachment; filename="update.exe"
+Content-Transfer-Encoding: base64
+
+TVqQAAMAAAA=
+
+--b1--
